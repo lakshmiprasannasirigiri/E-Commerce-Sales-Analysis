@@ -382,17 +382,17 @@ Some potential improvements for this project include:
 
 # 👨‍💻 Author
 
-### Prateek Nayak
+### Sirigiri Lakshmi Prasanna
 
-**B.Tech CSE (Data Science) | Aspiring Data Analyst / Data Scientist**
+**B.Tech CSE (Data Science) | Aspiring Data Analyst / QA Engineer**
 
-I enjoy working with data, building dashboards, and turning real-world datasets into useful business insights.
+I enjoy working with data, building dashboards, analyzing real-world datasets, and ensuring software quality through testing. I am passionate about turning data into meaningful business insights and building reliable applications.
 
 <p align="left">
-<a href="https://github.com/prateek-nayak-2911">
+<a href="https://github.com/lakshmiprasannasirigiri">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/prateeknayak29/">
+<a href="https://www.linkedin.com/in/lakshmiprasanna-sirigiri">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 </p>
